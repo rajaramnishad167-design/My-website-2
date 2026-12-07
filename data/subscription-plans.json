@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "plans": [
+    {
+      "id": "plan-7-days",
+      "name": "7 Days Premium Pass",
+      "tagline": "शादी सप्ताह व त्वरित एल्बम डिलीवरी के लिए आदर्श",
+      "priceInr": 700,
+      "priceMonthlyInr": 700,
+      "durationDays": 7,
+      "badge": "त्वरित पैक",
+      "maxProjects": 0,
+      "maxStorageMb": 2048,
+      "allowVideos": true,
+      "allowPdf": true,
+      "allowZip": true,
+      "allowSocialPack": true,
+      "allowPremiumTemplates": true,
+      "allowQr": true,
+      "allowCustomBranding": true,
+      "highlights": [
+        "7 दिनों के लिए सभी प्रीमियम फ़ीचर्स सक्रिय",
+        "संपूर्ण वेडिंग एल्बम PDF डाउनलोड",
+        "सभी हाई-रेज़ोल्यूशन फ़ोटो ZIP डाउनलोड",
+        "सोशल मीडिया रीसाइज़्ड पैक (Post/Story/Share)",
+        "प्रिंट-रेडी Royal QR शेयर कार्ड डाउनलोड",
+        "असीमित वेडिंग प्रोजेक्ट्स व ग्राहक प्रोफ़ाइल"
+      ],
+      "active": true,
+      "isDefault": true,
+      "updatedAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "plan-1-month",
+      "name": "1 Month Premium Pass",
+      "tagline": "पेशेवर स्टूडियो व पूर्ण वेडिंग सीज़न के लिए सर्वश्रेष्ठ",
+      "priceInr": 1500,
+      "priceMonthlyInr": 1500,
+      "durationDays": 30,
+      "badge": "सबसे लोकप्रिय",
+      "maxProjects": 0,
+      "maxStorageMb": 6144,
+      "allowVideos": true,
+      "allowPdf": true,
+      "allowZip": true,
+      "allowSocialPack": true,
+      "allowPremiumTemplates": true,
+      "allowQr": true,
+      "allowCustomBranding": true,
+      "highlights": [
+        "30 दिनों के लिए सभी प्रीमियम फ़ीचर्स सक्रिय",
+        "संपूर्ण वेडिंग एल्बम PDF डाउनलोड (बिना सीमा)",
+        "सभी हाई-रेज़ोल्यूशन फ़ोटो ZIP डाउनलोड",
+        "प्रीमियम एल्बम टेम्पलेट्स व कस्टम स्टूडियो ब्रांडिंग",
+        "एडवांस्ड QR कोड शेयर कार्ड और सोशल पैक",
+        "6 GB सुरक्षित फ़ोटो व वीडियो स्टोरेज + असीमित प्रोजेक्ट्स"
+      ],
+      "active": true,
+      "isDefault": false,
+      "updatedAt": "2026-12-07T00:00:00.000Z"
+    }
+  ]
+}

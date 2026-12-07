@@ -1,0 +1,6 @@
+{
+  "name": "RK Studio Weddings",
+  "description": "Cinematic wedding invitation platform with AI wedding card extraction, multi-project shareable links, interactive event schedules, galleries, and guest RSVPs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

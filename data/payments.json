@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "settings": {
+    "upiId": "6265730692@ybl",
+    "upiDisplayName": "RK Studio",
+    "paymentInstructions": "ऊपर दिए UPI QR कोड को स्कैन करें या UPI ऐप से सटीक राशि भेजें, फिर 12-अंकीय UTR / Transaction Reference नंबर दर्ज करें। सत्यापन के तुरंत बाद प्रीमियम प्लान सक्रिय हो जाएगा।",
+    "supportWhatsapp": "916265730692",
+    "updatedAt": "2026-12-07T09:27:10.683Z"
+  },
+  "payments": []
+}

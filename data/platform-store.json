@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "currentVersion": "2.1.0",
+  "settings": {
+    "siteTitle": "RK Studio — शुभ विवाह डिजिटल आमंत्रण प्लेटफ़ॉर्म",
+    "studioName": "RK Studio",
+    "studioTagline": "शुभ विवाह आमंत्रण प्लेटफ़ॉर्म",
+    "seoDescription": "शाही हिंदी विवाह पत्रिका, AI कार्ड स्कैनर, परिवारजन एडिटर, लाइव काउंटडाउन, गैलरी और RSVP।",
+    "defaultWeddingSlug": "rajaram-pooja",
+    "announcementEnabled": false,
+    "announcementText": "",
+    "allowPublicProjectCreation": true,
+    "support": {
+      "mobileDisplay": "6265730692",
+      "callNumber": "+916265730692",
+      "whatsappNumber": "916265730692",
+      "email": "rajaramnishad167@gmail.com",
+      "supportHours": "प्रतिदिन · सुबह 9:00 से रात 9:00 बजे तक",
+      "headline": "ग्राहक सहायता एवं संपर्क (Customer Support)",
+      "subtext": "शादी की डिजिटल वेबसाइट, कार्ड एडिटिंग या किसी भी सहायता के लिए सीधे कॉल, WhatsApp या ईमेल द्वारा संपर्क करें — बिना किसी लॉगिन के।"
+    },
+    "updatedAt": "2026-12-07T04:18:46.794Z",
+    "updatedBy": "system"
+  },
+  "features": [
+    {
+      "key": "familySection",
+      "name": "परिवारजन कस्टम सेक्शन",
+      "description": "1 से 15 कस्टम परिवार भाग (वर पक्ष, कन्या पक्ष, ननिहाल, विनीत आदि) व इनलाइन एडिटर।",
+      "category": "core",
+      "stage": "stable",
+      "enabled": true,
+      "version": "1.5.0",
+      "isSystem": true,
+      "rolloutNotes": "सभी प्रोजेक्ट्स के लिए पूर्णतः सक्रिय।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "eventsSection",
+      "name": "मांगलिक कार्यक्रम एवं मैप",
+      "description": "हल्दी, मेहंदी, सगाई, विवाह व रिसेप्शन विवरण और Google Maps लोकेशन।",
+      "category": "core",
+      "stage": "stable",
+      "enabled": true,
+      "version": "1.0.0",
+      "isSystem": true,
+      "rolloutNotes": "इंटरैक्टिव सेरेमनी स्विचर सहित सक्रिय।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "photoGallery",
+      "name": "फ़ोटो गैलरी एवं प्री-वेडिंग रील्स",
+      "description": "बेंटो गैलरी ग्रिड, लाइटबॉक्स, सिनेमैटिक रील प्लेयर और पर-कार्ड इमेज रिप्लेस/क्रॉप।",
+      "category": "core",
+      "stage": "stable",
+      "enabled": true,
+      "version": "2.0.0",
+      "isSystem": true,
+      "rolloutNotes": "प्रत्येक कार्ड के लिए क्रॉप व रिसाइज़ अपलोड उपलब्ध।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "rsvpForm",
+      "name": "अतिथि RSVP एवं उपस्थिति पुष्टि",
+      "description": "मेहमानों की उपस्थिति, संख्या और शुभकामना संदेश सेव करने वाला सेक्शन।",
+      "category": "core",
+      "stage": "stable",
+      "enabled": true,
+      "version": "1.0.0",
+      "isSystem": true,
+      "rolloutNotes": "लाइव अतिथि गणना के साथ सक्रिय।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "customerSupport",
+      "name": "ग्राहक सहायता (Customer Support)",
+      "description": "बिना लॉगिन के डायरेक्ट कॉल (tel:), WhatsApp चैट और Gmail संपर्क सेक्शन।",
+      "category": "core",
+      "stage": "stable",
+      "enabled": true,
+      "version": "2.1.0",
+      "isSystem": true,
+      "rolloutNotes": "मोबाइल और डेस्कटॉप दोनों पर डायरेक्ट लिंक सक्रिय।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "aiCardScanner",
+      "name": "AI विवाह कार्ड स्कैनर",
+      "description": "शादी कार्ड की फोटो से नाम, तारीख़, स्थान व कार्यक्रम स्वतः निकालने की सुविधा।",
+      "category": "studio",
+      "stage": "stable",
+      "enabled": true,
+      "version": "1.2.0",
+      "isSystem": true,
+      "rolloutNotes": "सर्वर-साइड Gemini API के माध्यम से सुरक्षित।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "songTrimmer",
+      "name": "वेडिंग गीत अपलोड व ट्रिमर",
+      "description": "बैकग्राउंड शहनाई/शादी गीत अपलोड करने और मनपसंद हिस्सा ट्रिम करने का टूल।",
+      "category": "studio",
+      "stage": "stable",
+      "enabled": true,
+      "version": "1.4.0",
+      "isSystem": true,
+      "rolloutNotes": "MP3, WAV, M4A, AAC और OGG समर्थित।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "patrikaDownload",
+      "name": "डिजिटल पत्रिका PNG डाउनलोड",
+      "description": "फ्लोरल व शुभ हाथ वाले बैकग्राउंड और फ्रंट कपल फोटो के साथ हाई-रेज़ पत्रिका डाउनलोड।",
+      "category": "guest",
+      "stage": "stable",
+      "enabled": true,
+      "version": "2.0.0",
+      "isSystem": true,
+      "rolloutNotes": "कैनवास आधारित उच्च-गुणवत्ता PNG निर्यात।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "newWeddingCreation",
+      "name": "नया विवाह प्रोजेक्ट निर्माण",
+      "description": "हेडर व स्टूडियो पैनल से नए विवाह आमंत्रण वेबसाइट बनाने का विकल्प।",
+      "category": "studio",
+      "stage": "stable",
+      "enabled": true,
+      "version": "1.0.0",
+      "isSystem": true,
+      "rolloutNotes": "प्राइवेट एडिट लिंक ऑटो-जनरेट होता है।",
+      "updatedAt": "2026-12-07T04:18:46.794Z",
+      "updatedBy": "system"
+    }
+  ],
+  "maintenance": {
+    "enabled": false,
+    "headline": "वेबसाइट अपडेट चल रहा है",
+    "message": "हम आपके लिए नए फ़ीचर्स और बेहतर अनुभव तैयार कर रहे हैं। कृपया कुछ समय बाद पुनः पधारें। किसी भी ज़रूरी सहायता के लिए नीचे दिए संपर्क विकल्प उपयोग करें।",
+    "estimatedReturn": "लगभग 30 मिनट में उपलब्ध",
+    "showSupportLinks": true,
+    "updatedAt": "2026-12-07T04:18:46.794Z",
+    "updatedBy": "system"
+  },
+  "versions": [
+    {
+      "id": "rel-2-1-0",
+      "version": "2.1.0",
+      "title": "Professional Admin Dashboard, Future Update System & Customer Support",
+      "releaseType": "minor",
+      "notes": [
+        "सुरक्षित सर्वर-साइड Admin Login व Role-Based Access Control जोड़ा गया।",
+        "Website Settings, Feature Management, Maintenance Mode, Version History और Backup Management जोड़े गए।",
+        "डायरेक्ट Call, WhatsApp और Gmail के साथ नया Customer Support सेक्शन जोड़ा गया।"
+      ],
+      "createdAt": "2026-12-07T04:18:46.794Z",
+      "createdBy": "system",
+      "snapshot": {
+        "settings": {
+          "siteTitle": "RK Studio — शुभ विवाह डिजिटल आमंत्रण प्लेटफ़ॉर्म",
+          "studioName": "RK Studio",
+          "studioTagline": "शुभ विवाह आमंत्रण प्लेटफ़ॉर्म",
+          "seoDescription": "शाही हिंदी विवाह पत्रिका, AI कार्ड स्कैनर, परिवारजन एडिटर, लाइव काउंटडाउन, गैलरी और RSVP।",
+          "defaultWeddingSlug": "rajaram-pooja",
+          "announcementEnabled": false,
+          "announcementText": "",
+          "allowPublicProjectCreation": true,
+          "support": {
+            "mobileDisplay": "6265730692",
+            "callNumber": "+916265730692",
+            "whatsappNumber": "916265730692",
+            "email": "rajaramnishad167@gmail.com",
+            "supportHours": "प्रतिदिन · सुबह 9:00 से रात 9:00 बजे तक",
+            "headline": "ग्राहक सहायता एवं संपर्क (Customer Support)",
+            "subtext": "शादी की डिजिटल वेबसाइट, कार्ड एडिटिंग या किसी भी सहायता के लिए सीधे कॉल, WhatsApp या ईमेल द्वारा संपर्क करें — बिना किसी लॉगिन के।"
+          },
+          "updatedAt": "2026-12-07T04:18:46.794Z",
+          "updatedBy": "system"
+        },
+        "features": [
+          {
+            "key": "familySection",
+            "name": "परिवारजन कस्टम सेक्शन",
+            "description": "1 से 15 कस्टम परिवार भाग (वर पक्ष, कन्या पक्ष, ननिहाल, विनीत आदि) व इनलाइन एडिटर।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.5.0",
+            "isSystem": true,
+            "rolloutNotes": "सभी प्रोजेक्ट्स के लिए पूर्णतः सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "eventsSection",
+            "name": "मांगलिक कार्यक्रम एवं मैप",
+            "description": "हल्दी, मेहंदी, सगाई, विवाह व रिसेप्शन विवरण और Google Maps लोकेशन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "इंटरैक्टिव सेरेमनी स्विचर सहित सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "photoGallery",
+            "name": "फ़ोटो गैलरी एवं प्री-वेडिंग रील्स",
+            "description": "बेंटो गैलरी ग्रिड, लाइटबॉक्स, सिनेमैटिक रील प्लेयर और पर-कार्ड इमेज रिप्लेस/क्रॉप।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.0.0",
+            "isSystem": true,
+            "rolloutNotes": "प्रत्येक कार्ड के लिए क्रॉप व रिसाइज़ अपलोड उपलब्ध।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "rsvpForm",
+            "name": "अतिथि RSVP एवं उपस्थिति पुष्टि",
+            "description": "मेहमानों की उपस्थिति, संख्या और शुभकामना संदेश सेव करने वाला सेक्शन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "लाइव अतिथि गणना के साथ सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "customerSupport",
+            "name": "ग्राहक सहायता (Customer Support)",
+            "description": "बिना लॉगिन के डायरेक्ट कॉल (tel:), WhatsApp चैट और Gmail संपर्क सेक्शन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.1.0",
+            "isSystem": true,
+            "rolloutNotes": "मोबाइल और डेस्कटॉप दोनों पर डायरेक्ट लिंक सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "aiCardScanner",
+            "name": "AI विवाह कार्ड स्कैनर",
+            "description": "शादी कार्ड की फोटो से नाम, तारीख़, स्थान व कार्यक्रम स्वतः निकालने की सुविधा।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.2.0",
+            "isSystem": true,
+            "rolloutNotes": "सर्वर-साइड Gemini API के माध्यम से सुरक्षित।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "songTrimmer",
+            "name": "वेडिंग गीत अपलोड व ट्रिमर",
+            "description": "बैकग्राउंड शहनाई/शादी गीत अपलोड करने और मनपसंद हिस्सा ट्रिम करने का टूल।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.4.0",
+            "isSystem": true,
+            "rolloutNotes": "MP3, WAV, M4A, AAC और OGG समर्थित।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "patrikaDownload",
+            "name": "डिजिटल पत्रिका PNG डाउनलोड",
+            "description": "फ्लोरल व शुभ हाथ वाले बैकग्राउंड और फ्रंट कपल फोटो के साथ हाई-रेज़ पत्रिका डाउनलोड।",
+            "category": "guest",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.0.0",
+            "isSystem": true,
+            "rolloutNotes": "कैनवास आधारित उच्च-गुणवत्ता PNG निर्यात।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "newWeddingCreation",
+            "name": "नया विवाह प्रोजेक्ट निर्माण",
+            "description": "हेडर व स्टूडियो पैनल से नए विवाह आमंत्रण वेबसाइट बनाने का विकल्प।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "प्राइवेट एडिट लिंक ऑटो-जनरेट होता है।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          }
+        ],
+        "maintenance": {
+          "enabled": false,
+          "headline": "वेबसाइट अपडेट चल रहा है",
+          "message": "हम आपके लिए नए फ़ीचर्स और बेहतर अनुभव तैयार कर रहे हैं। कृपया कुछ समय बाद पुनः पधारें। किसी भी ज़रूरी सहायता के लिए नीचे दिए संपर्क विकल्प उपयोग करें।",
+          "estimatedReturn": "लगभग 30 मिनट में उपलब्ध",
+          "showSupportLinks": true,
+          "updatedAt": "2026-12-07T04:18:46.794Z",
+          "updatedBy": "system"
+        }
+      }
+    },
+    {
+      "id": "rel-2-0-0",
+      "version": "2.0.0",
+      "title": "Floral Patrika PNG Export & Per-Card Gallery Replacement",
+      "releaseType": "major",
+      "notes": [
+        "फ्लोरल व शुभ हाथ वाली पत्रिका बैकग्राउंड के साथ PNG डाउनलोड जोड़ा गया।",
+        "गैलरी की हर इमेज को सीधे बदलने, क्रॉप और रिसाइज़ करने की सुविधा जोड़ी गई।"
+      ],
+      "createdAt": "2026-12-04T08:20:00.000Z",
+      "createdBy": "system",
+      "snapshot": {
+        "settings": {
+          "siteTitle": "RK Studio — शुभ विवाह डिजिटल आमंत्रण प्लेटफ़ॉर्म",
+          "studioName": "RK Studio",
+          "studioTagline": "शुभ विवाह आमंत्रण प्लेटफ़ॉर्म",
+          "seoDescription": "शाही हिंदी विवाह पत्रिका, AI कार्ड स्कैनर, परिवारजन एडिटर, लाइव काउंटडाउन, गैलरी और RSVP।",
+          "defaultWeddingSlug": "rajaram-pooja",
+          "announcementEnabled": false,
+          "announcementText": "",
+          "allowPublicProjectCreation": true,
+          "support": {
+            "mobileDisplay": "6265730692",
+            "callNumber": "+916265730692",
+            "whatsappNumber": "916265730692",
+            "email": "rajaramnishad167@gmail.com",
+            "supportHours": "प्रतिदिन · सुबह 9:00 से रात 9:00 बजे तक",
+            "headline": "ग्राहक सहायता एवं संपर्क (Customer Support)",
+            "subtext": "शादी की डिजिटल वेबसाइट, कार्ड एडिटिंग या किसी भी सहायता के लिए सीधे कॉल, WhatsApp या ईमेल द्वारा संपर्क करें — बिना किसी लॉगिन के।"
+          },
+          "updatedAt": "2026-12-07T04:18:46.794Z",
+          "updatedBy": "system"
+        },
+        "features": [
+          {
+            "key": "familySection",
+            "name": "परिवारजन कस्टम सेक्शन",
+            "description": "1 से 15 कस्टम परिवार भाग (वर पक्ष, कन्या पक्ष, ननिहाल, विनीत आदि) व इनलाइन एडिटर।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.5.0",
+            "isSystem": true,
+            "rolloutNotes": "सभी प्रोजेक्ट्स के लिए पूर्णतः सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "eventsSection",
+            "name": "मांगलिक कार्यक्रम एवं मैप",
+            "description": "हल्दी, मेहंदी, सगाई, विवाह व रिसेप्शन विवरण और Google Maps लोकेशन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "इंटरैक्टिव सेरेमनी स्विचर सहित सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "photoGallery",
+            "name": "फ़ोटो गैलरी एवं प्री-वेडिंग रील्स",
+            "description": "बेंटो गैलरी ग्रिड, लाइटबॉक्स, सिनेमैटिक रील प्लेयर और पर-कार्ड इमेज रिप्लेस/क्रॉप।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.0.0",
+            "isSystem": true,
+            "rolloutNotes": "प्रत्येक कार्ड के लिए क्रॉप व रिसाइज़ अपलोड उपलब्ध।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "rsvpForm",
+            "name": "अतिथि RSVP एवं उपस्थिति पुष्टि",
+            "description": "मेहमानों की उपस्थिति, संख्या और शुभकामना संदेश सेव करने वाला सेक्शन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "लाइव अतिथि गणना के साथ सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "customerSupport",
+            "name": "ग्राहक सहायता (Customer Support)",
+            "description": "बिना लॉगिन के डायरेक्ट कॉल (tel:), WhatsApp चैट और Gmail संपर्क सेक्शन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.1.0",
+            "isSystem": true,
+            "rolloutNotes": "मोबाइल और डेस्कटॉप दोनों पर डायरेक्ट लिंक सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "aiCardScanner",
+            "name": "AI विवाह कार्ड स्कैनर",
+            "description": "शादी कार्ड की फोटो से नाम, तारीख़, स्थान व कार्यक्रम स्वतः निकालने की सुविधा।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.2.0",
+            "isSystem": true,
+            "rolloutNotes": "सर्वर-साइड Gemini API के माध्यम से सुरक्षित।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "songTrimmer",
+            "name": "वेडिंग गीत अपलोड व ट्रिमर",
+            "description": "बैकग्राउंड शहनाई/शादी गीत अपलोड करने और मनपसंद हिस्सा ट्रिम करने का टूल।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.4.0",
+            "isSystem": true,
+            "rolloutNotes": "MP3, WAV, M4A, AAC और OGG समर्थित।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "patrikaDownload",
+            "name": "डिजिटल पत्रिका PNG डाउनलोड",
+            "description": "फ्लोरल व शुभ हाथ वाले बैकग्राउंड और फ्रंट कपल फोटो के साथ हाई-रेज़ पत्रिका डाउनलोड।",
+            "category": "guest",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.0.0",
+            "isSystem": true,
+            "rolloutNotes": "कैनवास आधारित उच्च-गुणवत्ता PNG निर्यात।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "newWeddingCreation",
+            "name": "नया विवाह प्रोजेक्ट निर्माण",
+            "description": "हेडर व स्टूडियो पैनल से नए विवाह आमंत्रण वेबसाइट बनाने का विकल्प।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "प्राइवेट एडिट लिंक ऑटो-जनरेट होता है।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          }
+        ],
+        "maintenance": {
+          "enabled": false,
+          "headline": "वेबसाइट अपडेट चल रहा है",
+          "message": "हम आपके लिए नए फ़ीचर्स और बेहतर अनुभव तैयार कर रहे हैं। कृपया कुछ समय बाद पुनः पधारें। किसी भी ज़रूरी सहायता के लिए नीचे दिए संपर्क विकल्प उपयोग करें।",
+          "estimatedReturn": "लगभग 30 मिनट में उपलब्ध",
+          "showSupportLinks": true,
+          "updatedAt": "2026-12-07T04:18:46.794Z",
+          "updatedBy": "system"
+        }
+      }
+    },
+    {
+      "id": "rel-1-5-0",
+      "version": "1.5.0",
+      "title": "Customizable 1–15 Family Sections & Royal Hero Stationery UI",
+      "releaseType": "minor",
+      "notes": [
+        "परिवारजन सेक्शन को 1 से 15 कस्टम भागों व हिंदी प्रीसेट्स के साथ अपग्रेड किया गया।",
+        "फ्रंट कपल फोटो के लिए इंटरैक्टिव क्रॉप व रिसाइज़ मोडल जोड़ा गया।"
+      ],
+      "createdAt": "2026-12-04T06:00:00.000Z",
+      "createdBy": "system",
+      "snapshot": {
+        "settings": {
+          "siteTitle": "RK Studio — शुभ विवाह डिजिटल आमंत्रण प्लेटफ़ॉर्म",
+          "studioName": "RK Studio",
+          "studioTagline": "शुभ विवाह आमंत्रण प्लेटफ़ॉर्म",
+          "seoDescription": "शाही हिंदी विवाह पत्रिका, AI कार्ड स्कैनर, परिवारजन एडिटर, लाइव काउंटडाउन, गैलरी और RSVP।",
+          "defaultWeddingSlug": "rajaram-pooja",
+          "announcementEnabled": false,
+          "announcementText": "",
+          "allowPublicProjectCreation": true,
+          "support": {
+            "mobileDisplay": "6265730692",
+            "callNumber": "+916265730692",
+            "whatsappNumber": "916265730692",
+            "email": "rajaramnishad167@gmail.com",
+            "supportHours": "प्रतिदिन · सुबह 9:00 से रात 9:00 बजे तक",
+            "headline": "ग्राहक सहायता एवं संपर्क (Customer Support)",
+            "subtext": "शादी की डिजिटल वेबसाइट, कार्ड एडिटिंग या किसी भी सहायता के लिए सीधे कॉल, WhatsApp या ईमेल द्वारा संपर्क करें — बिना किसी लॉगिन के।"
+          },
+          "updatedAt": "2026-12-07T04:18:46.794Z",
+          "updatedBy": "system"
+        },
+        "features": [
+          {
+            "key": "familySection",
+            "name": "परिवारजन कस्टम सेक्शन",
+            "description": "1 से 15 कस्टम परिवार भाग (वर पक्ष, कन्या पक्ष, ननिहाल, विनीत आदि) व इनलाइन एडिटर।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.5.0",
+            "isSystem": true,
+            "rolloutNotes": "सभी प्रोजेक्ट्स के लिए पूर्णतः सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "eventsSection",
+            "name": "मांगलिक कार्यक्रम एवं मैप",
+            "description": "हल्दी, मेहंदी, सगाई, विवाह व रिसेप्शन विवरण और Google Maps लोकेशन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "इंटरैक्टिव सेरेमनी स्विचर सहित सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "photoGallery",
+            "name": "फ़ोटो गैलरी एवं प्री-वेडिंग रील्स",
+            "description": "बेंटो गैलरी ग्रिड, लाइटबॉक्स, सिनेमैटिक रील प्लेयर और पर-कार्ड इमेज रिप्लेस/क्रॉप।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.0.0",
+            "isSystem": true,
+            "rolloutNotes": "प्रत्येक कार्ड के लिए क्रॉप व रिसाइज़ अपलोड उपलब्ध।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "rsvpForm",
+            "name": "अतिथि RSVP एवं उपस्थिति पुष्टि",
+            "description": "मेहमानों की उपस्थिति, संख्या और शुभकामना संदेश सेव करने वाला सेक्शन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "लाइव अतिथि गणना के साथ सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "customerSupport",
+            "name": "ग्राहक सहायता (Customer Support)",
+            "description": "बिना लॉगिन के डायरेक्ट कॉल (tel:), WhatsApp चैट और Gmail संपर्क सेक्शन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.1.0",
+            "isSystem": true,
+            "rolloutNotes": "मोबाइल और डेस्कटॉप दोनों पर डायरेक्ट लिंक सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "aiCardScanner",
+            "name": "AI विवाह कार्ड स्कैनर",
+            "description": "शादी कार्ड की फोटो से नाम, तारीख़, स्थान व कार्यक्रम स्वतः निकालने की सुविधा।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.2.0",
+            "isSystem": true,
+            "rolloutNotes": "सर्वर-साइड Gemini API के माध्यम से सुरक्षित।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "songTrimmer",
+            "name": "वेडिंग गीत अपलोड व ट्रिमर",
+            "description": "बैकग्राउंड शहनाई/शादी गीत अपलोड करने और मनपसंद हिस्सा ट्रिम करने का टूल।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.4.0",
+            "isSystem": true,
+            "rolloutNotes": "MP3, WAV, M4A, AAC और OGG समर्थित।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "patrikaDownload",
+            "name": "डिजिटल पत्रिका PNG डाउनलोड",
+            "description": "फ्लोरल व शुभ हाथ वाले बैकग्राउंड और फ्रंट कपल फोटो के साथ हाई-रेज़ पत्रिका डाउनलोड।",
+            "category": "guest",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.0.0",
+            "isSystem": true,
+            "rolloutNotes": "कैनवास आधारित उच्च-गुणवत्ता PNG निर्यात।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "newWeddingCreation",
+            "name": "नया विवाह प्रोजेक्ट निर्माण",
+            "description": "हेडर व स्टूडियो पैनल से नए विवाह आमंत्रण वेबसाइट बनाने का विकल्प।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "प्राइवेट एडिट लिंक ऑटो-जनरेट होता है।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          }
+        ],
+        "maintenance": {
+          "enabled": false,
+          "headline": "वेबसाइट अपडेट चल रहा है",
+          "message": "हम आपके लिए नए फ़ीचर्स और बेहतर अनुभव तैयार कर रहे हैं। कृपया कुछ समय बाद पुनः पधारें। किसी भी ज़रूरी सहायता के लिए नीचे दिए संपर्क विकल्प उपयोग करें।",
+          "estimatedReturn": "लगभग 30 मिनट में उपलब्ध",
+          "showSupportLinks": true,
+          "updatedAt": "2026-12-07T04:18:46.794Z",
+          "updatedBy": "system"
+        }
+      }
+    },
+    {
+      "id": "rel-1-0-0",
+      "version": "1.0.0",
+      "title": "Initial RK Studio Wedding Platform Release",
+      "releaseType": "major",
+      "notes": [
+        "मुख्य शुभ विवाह पत्रिका, AI कार्ड स्कैनर, कार्यक्रम, गैलरी, गीत ट्रिमर और RSVP लॉन्च।"
+      ],
+      "createdAt": "2026-12-01T00:00:00.000Z",
+      "createdBy": "system",
+      "snapshot": {
+        "settings": {
+          "siteTitle": "RK Studio — शुभ विवाह डिजिटल आमंत्रण प्लेटफ़ॉर्म",
+          "studioName": "RK Studio",
+          "studioTagline": "शुभ विवाह आमंत्रण प्लेटफ़ॉर्म",
+          "seoDescription": "शाही हिंदी विवाह पत्रिका, AI कार्ड स्कैनर, परिवारजन एडिटर, लाइव काउंटडाउन, गैलरी और RSVP।",
+          "defaultWeddingSlug": "rajaram-pooja",
+          "announcementEnabled": false,
+          "announcementText": "",
+          "allowPublicProjectCreation": true,
+          "support": {
+            "mobileDisplay": "6265730692",
+            "callNumber": "+916265730692",
+            "whatsappNumber": "916265730692",
+            "email": "rajaramnishad167@gmail.com",
+            "supportHours": "प्रतिदिन · सुबह 9:00 से रात 9:00 बजे तक",
+            "headline": "ग्राहक सहायता एवं संपर्क (Customer Support)",
+            "subtext": "शादी की डिजिटल वेबसाइट, कार्ड एडिटिंग या किसी भी सहायता के लिए सीधे कॉल, WhatsApp या ईमेल द्वारा संपर्क करें — बिना किसी लॉगिन के।"
+          },
+          "updatedAt": "2026-12-07T04:18:46.794Z",
+          "updatedBy": "system"
+        },
+        "features": [
+          {
+            "key": "familySection",
+            "name": "परिवारजन कस्टम सेक्शन",
+            "description": "1 से 15 कस्टम परिवार भाग (वर पक्ष, कन्या पक्ष, ननिहाल, विनीत आदि) व इनलाइन एडिटर।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.5.0",
+            "isSystem": true,
+            "rolloutNotes": "सभी प्रोजेक्ट्स के लिए पूर्णतः सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "eventsSection",
+            "name": "मांगलिक कार्यक्रम एवं मैप",
+            "description": "हल्दी, मेहंदी, सगाई, विवाह व रिसेप्शन विवरण और Google Maps लोकेशन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "इंटरैक्टिव सेरेमनी स्विचर सहित सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "photoGallery",
+            "name": "फ़ोटो गैलरी एवं प्री-वेडिंग रील्स",
+            "description": "बेंटो गैलरी ग्रिड, लाइटबॉक्स, सिनेमैटिक रील प्लेयर और पर-कार्ड इमेज रिप्लेस/क्रॉप।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.0.0",
+            "isSystem": true,
+            "rolloutNotes": "प्रत्येक कार्ड के लिए क्रॉप व रिसाइज़ अपलोड उपलब्ध।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "rsvpForm",
+            "name": "अतिथि RSVP एवं उपस्थिति पुष्टि",
+            "description": "मेहमानों की उपस्थिति, संख्या और शुभकामना संदेश सेव करने वाला सेक्शन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "लाइव अतिथि गणना के साथ सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "customerSupport",
+            "name": "ग्राहक सहायता (Customer Support)",
+            "description": "बिना लॉगिन के डायरेक्ट कॉल (tel:), WhatsApp चैट और Gmail संपर्क सेक्शन।",
+            "category": "core",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.1.0",
+            "isSystem": true,
+            "rolloutNotes": "मोबाइल और डेस्कटॉप दोनों पर डायरेक्ट लिंक सक्रिय।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "aiCardScanner",
+            "name": "AI विवाह कार्ड स्कैनर",
+            "description": "शादी कार्ड की फोटो से नाम, तारीख़, स्थान व कार्यक्रम स्वतः निकालने की सुविधा।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.2.0",
+            "isSystem": true,
+            "rolloutNotes": "सर्वर-साइड Gemini API के माध्यम से सुरक्षित।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "songTrimmer",
+            "name": "वेडिंग गीत अपलोड व ट्रिमर",
+            "description": "बैकग्राउंड शहनाई/शादी गीत अपलोड करने और मनपसंद हिस्सा ट्रिम करने का टूल।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.4.0",
+            "isSystem": true,
+            "rolloutNotes": "MP3, WAV, M4A, AAC और OGG समर्थित।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "patrikaDownload",
+            "name": "डिजिटल पत्रिका PNG डाउनलोड",
+            "description": "फ्लोरल व शुभ हाथ वाले बैकग्राउंड और फ्रंट कपल फोटो के साथ हाई-रेज़ पत्रिका डाउनलोड।",
+            "category": "guest",
+            "stage": "stable",
+            "enabled": true,
+            "version": "2.0.0",
+            "isSystem": true,
+            "rolloutNotes": "कैनवास आधारित उच्च-गुणवत्ता PNG निर्यात।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          },
+          {
+            "key": "newWeddingCreation",
+            "name": "नया विवाह प्रोजेक्ट निर्माण",
+            "description": "हेडर व स्टूडियो पैनल से नए विवाह आमंत्रण वेबसाइट बनाने का विकल्प।",
+            "category": "studio",
+            "stage": "stable",
+            "enabled": true,
+            "version": "1.0.0",
+            "isSystem": true,
+            "rolloutNotes": "प्राइवेट एडिट लिंक ऑटो-जनरेट होता है।",
+            "updatedAt": "2026-12-07T04:18:46.794Z",
+            "updatedBy": "system"
+          }
+        ],
+        "maintenance": {
+          "enabled": false,
+          "headline": "वेबसाइट अपडेट चल रहा है",
+          "message": "हम आपके लिए नए फ़ीचर्स और बेहतर अनुभव तैयार कर रहे हैं। कृपया कुछ समय बाद पुनः पधारें। किसी भी ज़रूरी सहायता के लिए नीचे दिए संपर्क विकल्प उपयोग करें।",
+          "estimatedReturn": "लगभग 30 मिनट में उपलब्ध",
+          "showSupportLinks": true,
+          "updatedAt": "2026-12-07T04:18:46.794Z",
+          "updatedBy": "system"
+        }
+      }
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-init",
+      "timestamp": "2026-12-07T04:18:46.794Z",
+      "actorEmail": "system",
+      "actorRole": "super_admin",
+      "action": "SYSTEM_INIT",
+      "target": "platform-store",
+      "summary": "Admin Dashboard व Future Update System v2.1.0 प्रारंभ हुआ (पुराना डेटा सुरक्षित)।"
+    }
+  ]
+}

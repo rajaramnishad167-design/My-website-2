@@ -1,0 +1,714 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "key": "unlimitedProjects",
+      "name": "Unlimited Wedding Projects",
+      "description": "हर पंजीकृत स्टूडियो मुफ़्त में असीमित वेडिंग वेबसाइट बना, सेव और एडिट कर सकता है।",
+      "icon": "heart",
+      "category": "core",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "allowPublicGuestView": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "customerCrm",
+      "name": "Customer Profiles & CRM",
+      "description": "ग्राहकों के नाम, मोबाइल, WhatsApp, विवाह दिनांक और नोट्स सुरक्षित रूप से मैनेज करें।",
+      "icon": "users",
+      "category": "business",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "whatsappQuickChat": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "familySection",
+      "name": "परिवारजन एवं विनीत सेक्शन",
+      "description": "वर पक्ष, कन्या पक्ष, ननिहाल पक्ष, विनीत व स्वागत उत्सव जैसे कस्टम परिवार समूह।",
+      "icon": "users",
+      "category": "core",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "2.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "guest",
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "maxGroupsPerProject": 12
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "eventsSection",
+      "name": "मांगलिक कार्यक्रम टाइमलाइन",
+      "description": "हल्दी, मेहंदी, संगीत, शुभ विवाह व रिसेप्शन की तारीख़, समय और स्थान।",
+      "icon": "calendar",
+      "category": "core",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "2.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "guest",
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "showDressCode": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "photoGallery",
+      "name": "Wedding Photo Gallery & Cropper",
+      "description": "मल्टी-फ़ोटो अपलोड, पर-कार्ड रिप्लेस, इंटरैक्टिव क्रॉप/रीसाइज़ और लाइटबॉक्स।",
+      "icon": "image",
+      "category": "media",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "2.5.0",
+      "status": "active",
+      "allowedRoles": [
+        "guest",
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "maxPhotoMb": 12
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "videoGallery",
+      "name": "Wedding Highlight Videos",
+      "description": "MP4, WebM और MOV वेडिंग फ़िल्में व प्री-वेडिंग टीज़र अपलोड व स्ट्रीमिंग प्लेयर।",
+      "icon": "video",
+      "category": "media",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "guest",
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "maxVideoMb": 60
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "rsvpForm",
+      "name": "Guest RSVP & Blessings",
+      "description": "अतिथियों की उपस्थिति पुष्टि, कुल संख्या व शुभकामना संदेश सूची।",
+      "icon": "heart",
+      "category": "core",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "2.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "guest",
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "whatsappShareButton": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "customerSupport",
+      "name": "Direct Customer Support",
+      "description": "बिना लॉगिन सीधा कॉल, WhatsApp चैट और Gmail संपर्क सेक्शन।",
+      "icon": "phone",
+      "category": "core",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "2.1.0",
+      "status": "active",
+      "allowedRoles": [
+        "guest",
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "showHours": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "contactCardDownload",
+      "name": "Clean Modern Contact Card (PNG & VCF)",
+      "description": "कपल का नाम, विवाह दिनांक और स्टूडियो WhatsApp वाला डाउनलोड करने योग्य कॉन्टैक्ट कार्ड।",
+      "icon": "file",
+      "category": "downloads",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "2.6.0",
+      "status": "active",
+      "allowedRoles": [
+        "guest",
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "includeVCard": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "patrikaDownload",
+      "name": "Digital Wedding Invitations (HD Patrika PNG)",
+      "description": "कस्टम फ़्लोरल बैकग्राउंड, आर्च युगल फ़ोटो और पिता-ऊपर/माता-नीचे नामों वाली HD पत्रिका।",
+      "icon": "file",
+      "category": "downloads",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "2.4.0",
+      "status": "active",
+      "allowedRoles": [
+        "guest",
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "widthPx": 1200,
+        "heightPx": 1800
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "aiCardScanner",
+      "name": "AI Wedding Card Auto-Fill Scanner",
+      "description": "छपे हुए शादी कार्ड की फ़ोटो स्कैन कर नाम, तारीख़ व परिवारजन स्वतः भरें।",
+      "icon": "sparkles",
+      "category": "ai_future",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "2.1.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "fatherFirstExtraction": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "songTrimmer",
+      "name": "Wedding Music Upload & Trimmer",
+      "description": "पृष्ठभूमि मंगल संगीत अपलोड और स्टार्ट/एंड ट्रिम करने की सुविधा।",
+      "icon": "scissors",
+      "category": "media",
+      "tier": "free",
+      "requiresSubscription": false,
+      "implemented": true,
+      "enabled": true,
+      "isNew": false,
+      "isSystem": true,
+      "version": "2.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_free",
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "maxAudioMb": 15
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "albumPdfDownload",
+      "name": "Complete Wedding Album PDF",
+      "description": "रॉयल कवर, सभी हाई-रेज़ फ़ोटो स्प्रेड्स, हिंदी कैप्शन और स्टूडियो संपर्क पेज सहित A4 PDF।",
+      "icon": "book",
+      "category": "downloads",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "quality": 92,
+        "orientation": "landscape"
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "photoZipDownload",
+      "name": "High-Resolution Photos ZIP Download",
+      "description": "सभी मूल हाई-रेज़ोल्यूशन शादी की तस्वीरों का एक-क्लिक क्रमबद्ध ZIP आर्काइव।",
+      "icon": "download",
+      "category": "downloads",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "includeReadme": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "socialMediaPack",
+      "name": "Social Media Resized Pack ZIP",
+      "description": "Instagram Post (1080×1080), Story/Status (1080×1920) व Share (1200×630) ऑटो-रीसाइज़्ड पैक।",
+      "icon": "smartphone",
+      "category": "downloads",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "allowWatermarkToggle": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "advancedQrCode",
+      "name": "Advanced QR Code Share Card",
+      "description": "प्रिंट-रेडी Royal Dark Blue & Gold QR शेयर कार्ड PNG डाउनलोड व कस्टम ब्रांडिंग।",
+      "icon": "qr",
+      "category": "customization",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "cardResolutionPx": 900
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "premiumTemplates",
+      "name": "Premium Wedding Album Templates",
+      "description": "Royal Midnight Blue & Gold थीम व प्रीमियम फ़्लोरल स्टेशनरी पत्रिका लेआउट।",
+      "icon": "palette",
+      "category": "customization",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "defaultPalette": "royal-navy-gold"
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "premiumCustomization",
+      "name": "Premium Website Customization & Branding",
+      "description": "कस्टम स्टूडियो लोगो, संपर्क सिंक और डाउनलोड प्रतिबंध हटाने की सुविधा।",
+      "icon": "shield",
+      "category": "customization",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": true,
+      "enabled": true,
+      "isNew": true,
+      "isSystem": true,
+      "version": "3.0.0",
+      "status": "active",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "showStudioLogoInHeader": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "ai_photo_editing",
+      "name": "AI Photo Editing",
+      "description": "ऑटो कलर ग्रेडिंग, स्किन रीटचिंग व बैकग्राउंड एन्हांसमेंट (कोड मॉड्यूल विकास व डिप्लॉयमेंट के बाद सक्रिय होगा)।",
+      "icon": "wand",
+      "category": "ai_future",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": false,
+      "enabled": false,
+      "isNew": false,
+      "isSystem": false,
+      "version": "0.1.0-planned",
+      "status": "planned",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "requiresBuildDeployment": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "ai_album_designer",
+      "name": "AI Wedding Album Designer",
+      "description": "ऑटो-कोलाज और स्मार्ट स्प्रेड लेआउट जनरेटर (भविष्य के मॉड्यूल डिप्लॉयमेंट के लिए तैयार)।",
+      "icon": "sparkles",
+      "category": "ai_future",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": false,
+      "enabled": false,
+      "isNew": false,
+      "isSystem": false,
+      "version": "0.1.0-planned",
+      "status": "planned",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "requiresBuildDeployment": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "online_photo_editor",
+      "name": "Online Photo Editor",
+      "description": "ब्राउज़र में फ़िल्टर, ब्राइटनेस, कंट्रास्ट व टेक्स्ट ओवरले एडिटर (भविष्य का मॉड्यूल)।",
+      "icon": "image",
+      "category": "media",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": false,
+      "enabled": false,
+      "isNew": false,
+      "isSystem": false,
+      "version": "0.1.0-planned",
+      "status": "planned",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "requiresBuildDeployment": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "online_video_editor",
+      "name": "Online Video Editor",
+      "description": "रील ट्रिमिंग, म्यूज़िक सिंक व टाइटल कार्ड वीडियो एडिटर (भविष्य का मॉड्यूल)।",
+      "icon": "video",
+      "category": "media",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": false,
+      "enabled": false,
+      "isNew": false,
+      "isSystem": false,
+      "version": "0.1.0-planned",
+      "status": "planned",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "requiresBuildDeployment": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "advanced_photo_gallery",
+      "name": "Advanced Photo Gallery (AI Face Search)",
+      "description": "अतिथि सेल्फ़ी से अपनी तस्वीरें खोजें व स्मार्ट फ़ेवरेट सिलेक्शन (भविष्य का मॉड्यूल)।",
+      "icon": "sparkles",
+      "category": "media",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": false,
+      "enabled": false,
+      "isNew": false,
+      "isSystem": false,
+      "version": "0.1.0-planned",
+      "status": "planned",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "requiresBuildDeployment": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "online_booking_system",
+      "name": "Online Booking System",
+      "description": "स्टूडियो बुकिंग कैलेंडर, पैकेज कोटेशन और एडवांस रसीद प्रबंधन (भविष्य का मॉड्यूल)।",
+      "icon": "calendar",
+      "category": "business",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": false,
+      "enabled": false,
+      "isNew": false,
+      "isSystem": false,
+      "version": "0.1.0-planned",
+      "status": "planned",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "requiresBuildDeployment": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "mobile_app_integration",
+      "name": "Mobile Application Integration",
+      "description": "Android / iOS स्टूडियो ऐप सिंक व पुश नोटिफिकेशन API (भविष्य का मॉड्यूल)।",
+      "icon": "smartphone",
+      "category": "business",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": false,
+      "enabled": false,
+      "isNew": false,
+      "isSystem": false,
+      "version": "0.1.0-planned",
+      "status": "planned",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "requiresBuildDeployment": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    },
+    {
+      "key": "new_download_formats",
+      "name": "New Download Formats (RAW / Print Spreads)",
+      "description": "CMYK प्रिंट स्प्रेड PDF, TIFF और 4K WebP बैच एक्सपोर्ट (भविष्य का मॉड्यूल)।",
+      "icon": "download",
+      "category": "downloads",
+      "tier": "premium",
+      "requiresSubscription": true,
+      "implemented": false,
+      "enabled": false,
+      "isNew": false,
+      "isSystem": false,
+      "version": "0.1.0-planned",
+      "status": "planned",
+      "allowedRoles": [
+        "studio_premium",
+        "admin"
+      ],
+      "allowedStudioIds": [],
+      "settings": {
+        "requiresBuildDeployment": true
+      },
+      "createdAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z",
+      "updatedBy": "system"
+    }
+  ],
+  "history": [
+    {
+      "id": "fh_c6c03e8a71",
+      "timestamp": "2026-12-07T09:27:10.714Z",
+      "actorEmail": "system",
+      "moduleKey": "registry",
+      "moduleName": "Feature Management Registry",
+      "action": "created",
+      "summary": "RK STUDIO v3.0 मॉड्यूलर फ़ीचर रजिस्ट्री प्रारंभ की गई (18 सक्रिय/तैयार मॉड्यूल + 8 भविष्य विस्तार स्लॉट)।"
+    }
+  ]
+}
